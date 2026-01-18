@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Formatação Descomplicada — Formatação sem mistério, do jeito certo. Aprenda passo a passo a formatar seu PC com segurança e confiança."/>
+  <title>Formatação Descomplicada | Página de Vendas</title>
+
+  <!-- Fonte -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Fundo animado -->
+  <canvas id="fx-bg" aria-hidden="true"></canvas>
+
+  <!-- Barra topo -->
+  <header class="topbar" id="top">
+    <div class="container topbar__inner">
+      <a class="brand" href="#top" aria-label="Ir para o topo">
+        <span class="brand__name"><img src ="assets/logo.png" width="50px" height="50px"></span>
+      </a>
+
+      <nav class="nav">
+        <a href="#beneficios">Benefícios</a>
+        <a href="#conteudo">Conteúdo</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#garantia">Garantia</a>
+        <a class="nav__cta" href="https://pay.hotmart.com/T103932765U">Comprar</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#beneficios">Benefícios</a>
+      <a href="#conteudo">Conteúdo</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#garantia">Garantia</a>
+      <a class="nav__cta" href="#oferta">Comprar</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <div class="pill">
+            <span class="pill__glow"></span>
+            <span>🔥 Guia prático para iniciantes</span>
+          </div>
+
+          <h1>Formatação <span class="text-glow">Descomplicada</span></h1>
+          <p class="subtitle">Formatação sem mistério, do jeito certo.</p>
+
+          <ul class="checks">
+            <li>Aprenda a formatar seu computador com segurança</li>
+            <li>Evite erros comuns e não perca arquivos importantes</li>
+            <li>Deixe seu PC rápido, limpo e organizado</li>
+          </ul>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary js-buy" href="#oferta">
+              Quero aprender a formatar meu PC
+              <span class="btn__shine" aria-hidden="true"></span>
+            </a>
+            <a class="btn btn--ghost" href="#conteudo">Ver o que vem no guia</a>
+          </div>
+
+          <div class="hero__trust">
+            <div class="trust-item">✅ Acesso imediato</div>
+            <div class="trust-item">🔒 Pagamento seguro (Hotmart)</div>
+            <div class="trust-item">🛡️ Garantia de 7 dias</div>
+          </div>
+
+          <!-- Contador (também aparece na Sticky CTA) -->
+          <div class="countdown-card" aria-label="Oferta por tempo limitado">
+            <div class="countdown-card__left">
+              <strong>⏳ Oferta termina em:</strong>
+              <small>Garanta o valor promocional antes que acabe.</small>
+            </div>
+            <div class="countdown" id="countdown">
+              <div class="time"><span id="cd-h">00</span><em>h</em></div>
+              <div class="sep">:</div>
+              <div class="time"><span id="cd-m">00</span><em>m</em></div>
+              <div class="sep">:</div>
+              <div class="time"><span id="cd-s">00</span><em>s</em></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <div class="book-card">
+            <div class="book-card__glow" aria-hidden="true"></div>
+
+            <!-- Troque pela capa final -->
+            <img
+              class="book-img"
+              src="assets/capa.png"
+              alt="Capa do livro Formatação Descomplicada"
+              onerror="this.closest('.book-card').classList.add('no-img');"
+            />
+
+            <div class="book-fallback">
+              <p><strong>Coloque sua imagem em:</strong><br/> <code>assets/capa.png</code></p>
+              <p>ou troque o caminho no HTML.</p>
+            </div>
+
+            <div class="badge">
+              <span>📘 eBook</span>
+              <span class="dot">•</span>
+              <span>Checklist + Bônus</span>
+            </div>
+          </div>
+
+          <div class="mini-cards">
+            <div class="mini-card">
+              <div class="mini-ico">⚡</div>
+              <div>
+                <strong>Mais desempenho</strong>
+                <p>Otimizações finais para deixar o PC leve.</p>
+              </div>
+            </div>
+            <div class="mini-card">
+              <div class="mini-ico">🧠</div>
+              <div>
+                <strong>Sem “tecnês”</strong>
+                <p>Linguagem fácil e passo a passo.</p>
+              </div>
+            </div>
+            <div class="mini-card">
+              <div class="mini-ico">🧷</div>
+              <div>
+                <strong>Checklist</strong>
+                <p>Não esqueça nenhuma etapa importante.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__bottom">
+        <div class="container">
+          <div class="divider"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROBLEMA -->
+    <section class="section problem">
+      <div class="container">
+        <h2>Seu computador está assim?</h2>
+        <div class="grid-2">
+          <div class="card">
+            <ul class="bullets">
+              <li>PC lento e travando</li>
+              <li>Demora para ligar</li>
+              <li>Cheio de arquivos inúteis</li>
+              <li>Medo de formatar e perder tudo</li>
+              <li>Vídeos e tutoriais que só confundem</li>
+            </ul>
+            <p class="callout">Você não precisa ser técnico para resolver isso — só precisa do método certo.</p>
+          </div>
+
+          <div class="card card--glass">
+            <h3>O que muda com o guia</h3>
+            <p>Você vai entender o processo completo: preparação, backup, formatação e finalização — sem pular etapas.</p>
+
+            <div class="stats">
+              <div class="stat"><span class="stat__num">7</span><span class="stat__txt">dias de garantia</span></div>
+              <div class="stat"><span class="stat__num">100%</span><span class="stat__txt">passo a passo</span></div>
+              <div class="stat"><span class="stat__num">0</span><span class="stat__txt">mistério</span></div>
+            </div>
+
+            <a class="btn btn--primary btn--full js-buy" href="#oferta">
+              Quero acesso agora
+              <span class="btn__shine" aria-hidden="true"></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFÍCIOS -->
+    <section class="section" id="beneficios">
+      <div class="container">
+        <h2>O que você vai conquistar</h2>
+
+        <div class="cards-3">
+          <div class="benefit">
+            <div class="benefit__ico">✅</div>
+            <h3>Segurança</h3>
+            <p>Saiba exatamente o que fazer, em que ordem e como evitar erros comuns.</p>
+          </div>
+          <div class="benefit">
+            <div class="benefit__ico">💸</div>
+            <h3>Economia</h3>
+            <p>Menos dependência de assistência para tarefas simples do dia a dia.</p>
+          </div>
+          <div class="benefit">
+            <div class="benefit__ico">🚀</div>
+            <h3>Desempenho</h3>
+            <p>Seu PC mais leve, com ajustes finais e organização pós-formatação.</p>
+          </div>
+        </div>
+
+        <div class="center">
+          <a class="btn btn--ghost js-buy" href="#oferta">Quero o guia agora</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTEÚDO -->
+    <section class="section content" id="conteudo">
+      <div class="container">
+        <h2>O que vem dentro do guia</h2>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>Conteúdo prático</h3>
+            <ol class="steps">
+              <li>Preparação antes da formatação (o que você precisa)</li>
+              <li>Backup correto dos arquivos (o que salvar e onde)</li>
+              <li>Passo a passo da formatação (sem pular etapas)</li>
+              <li>Instalações essenciais (o básico bem feito)</li>
+              <li>Ajustes finais de desempenho (PC leve e organizado)</li>
+              <li>Checklist final (pra não esquecer nada)</li>
+            </ol>
+          </div>
+
+          <div class="card card--glass">
+            <h3>Para quem é</h3>
+            <ul class="bullets">
+              <li>Nunca formatou um PC</li>
+              <li>Tem medo de errar</li>
+              <li>Quer aprender de forma simples</li>
+              <li>Quer economizar dinheiro</li>
+              <li>Quer entender o processo de verdade</li>
+            </ul>
+
+            <div class="bonus">
+              <div class="bonus__tag">🎁 BÔNUS</div>
+              <p><strong>Checklist prático</strong> para não errar nenhuma etapa.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="section testimonials" id="depoimentos">
+      <div class="container">
+        <h2>O que as pessoas dizem</h2>
+
+        <div class="cards-3">
+          <figure class="quote">
+            <blockquote>“Eu tinha muito medo de formatar. Com o passo a passo, consegui fazer tudo certo!”</blockquote>
+            <figcaption>⭐️⭐️⭐️⭐️⭐️ — Maura/Aluna</figcaption>
+          </figure>
+
+          <figure class="quote">
+            <blockquote>“Meu PC ficou outro depois que segui o guia. Explicação simples e direta.”</blockquote>
+            <figcaption>⭐️⭐️⭐️⭐️⭐️ — Erick/Aluno</figcaption>
+          </figure>
+
+          <figure class="quote">
+            <blockquote>“Conteúdo prático, sem enrolação. Valeu demais.”</blockquote>
+            <figcaption>⭐️⭐️⭐️⭐️⭐️ — Ricardo/Aluno</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFERTA -->
+    <section class="section offer" id="oferta">
+      <div class="container">
+        <div class="offer__box">
+          <div class="offer__left">
+            <h2>Garanta seu acesso agora</h2>
+            <p class="offer__desc">
+              Receba o <strong>Formatação Descomplicada</strong> e comece hoje mesmo.
+              Acesso imediato após a compra pela Hotmart.
+            </p>
+
+            <ul class="checks">
+              <li>📘 eBook completo + passo a passo</li>
+              <li>🎁 Checklist bônus</li>
+              <li>⚡ Método simples e direto</li>
+              <li>🛡️ Garantia de 7 dias</li>
+            </ul>
+          </div>
+
+          <div class="offer__right">
+            <div class="price">
+              <div class="price__top">De <s>R$ 49,90</s> por</div>
+              <div class="price__main">R$ <span id="priceValue">19</span><span class="price__cents">,90</span></div>
+              <div class="price__sub">ou 2x no cartão</div>
+            </div>
+
+            <!-- IMPORTANTE: coloque seu link real -->
+            <a class="btn btn--primary btn--full js-hotmart-link" id="buyBtn"
+               href="https://pay.hotmart.com/T103932765U"
+               target="_blank" rel="noopener">
+              Comprar agora na Hotmart
+              <span class="btn__shine" aria-hidden="true"></span>
+            </a>
+
+            <div class="secure">
+              <span>🔒 Pagamento seguro</span>
+              <span>⚡ Acesso imediato</span>
+              <span>🧾 Compra pela Hotmart</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GARANTIA -->
+    <section class="section guarantee" id="garantia">
+      <div class="container">
+        <div class="card guarantee__box">
+          <div class="guarantee__seal">7</div>
+          <div>
+            <h2>Garantia de 7 dias</h2>
+            <p>Se você não gostar do conteúdo, pode solicitar reembolso em até 7 dias pela Hotmart. Sem riscos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <div class="container">
+        <h2>Perguntas frequentes</h2>
+
+        <div class="accordion">
+          <details>
+            <summary>Serve para iniciantes?</summary>
+            <p>Sim! O guia é feito para quem nunca formatou, com linguagem fácil e passo a passo.</p>
+          </details>
+
+          <details>
+            <summary>Vou perder meus arquivos?</summary>
+            <p>Você aprende o backup correto antes da etapa de formatação, evitando perda de documentos.</p>
+          </details>
+
+          <details>
+            <summary>Este método funciona em qualquer maquina?</summary>
+            <p>Funciona para TODOS desktops,notebooks...</p>
+          </details>
+
+          <details>
+            <summary>Dúvidas?</summary>
+            <p>Para suporte entre em contato neste WHATSAPP (34)9107-0017 ou jptechudi@gmail.com</p>
+          </details>
+        </div>
+
+        <div class="center">
+          <a class="btn btn--primary js-buy" href="#oferta">
+            Quero começar agora
+            <span class="btn__shine" aria-hidden="true"></span>
+          </a>
+        </div>
+
+        <p class="disclaimer">
+          Este guia tem fins educativos. Resultados variam conforme hardware/estado do PC.
+          Em casos específicos, recomenda-se suporte técnico especializado.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <strong>JP – Soluções em Informática</strong>
+        <p>© <span id="year"></span> • Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky CTA (mobile) -->
+  <div class="sticky-cta" id="stickyCta" aria-label="Barra fixa de compra">
+    <div class="sticky-cta__inner">
+      <div class="sticky-cta__left">
+        <strong>Formatação Descomplicada</strong>
+        <span class="sticky-cta__timer">
+          ⏳ <span id="cd2-h">00</span>:<span id="cd2-m">00</span>:<span id="cd2-s">00</span>
+        </span>
+      </div>
+
+      <a class="sticky-cta__btn js-hotmart-link" href="https://pay.hotmart.com/T103932765U" target="_blank" rel="noopener">
+        Comprar
+      </a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
